@@ -1,0 +1,31 @@
+# Виртуальные окружения
+venv/
+env/
+.venv/
+
+# Кэш Python и временные файлы
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# IDE
+.vscode/
+.idea/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Переменные окружения
+.env
+
+# CatBoost
+catboost_info/
+*.tfevents
+*.tsv
